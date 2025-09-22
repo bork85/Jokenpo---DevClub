@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+}
+
+body {
+    background: url("https://picsum.photos/seed/nature2/1600/900");
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    border-radius: 50px;
+    background-color: rgb(232, 232, 232);
+}
+
+h1 {
+    font-size: 60px;
+    color: rgb(80, 78, 81);
+    margin: 0 0 15px 0;
+}
+
+button {
+    padding: 20px;
+    font-size: 100px;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: opacity 0.5s ease-in-out;
+    filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.25));
+}
+
+button:hover {
+    opacity: 0.7;
+}
+
+.bts {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+#rock {
+    background-color: rgb(71, 125, 125);
+}
+
+#paper {
+    background-color: rgb(71, 125, 125);
+}
+
+#scisor {
+    background-color: rgb(71, 125, 125);
+}
+
+p {
+    font-size: 28px;
+    margin-top: 15px;
+}
+
+span {
+    font-weight: 700;
+    font-size: 35;
+    color: blue
+}
+.result{
+    color: blueviolet;
+    font-size: 35px;
+}
